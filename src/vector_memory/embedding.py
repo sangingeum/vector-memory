@@ -13,7 +13,7 @@ from typing import Any
 import ollama
 
 _DEFAULTS: dict[str, str] = {
-    "ollama_url": "http://192.168.1.103:11434",
+    "ollama_url": "http://127.0.0.1:11434",
     "embed_model": "qwen3-embedding:8b",
 }
 
